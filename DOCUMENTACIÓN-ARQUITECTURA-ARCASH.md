@@ -1,7 +1,4 @@
 
- DOCUMENTACIÓN ARQUITECTURA ARCASH
-
-
 1. Descripción General del Proyecto
 ArCash es una innovadora aplicación de billetera virtual diseñada para revolucionar la gestión de finanzas personales, ofreciendo a los usuarios una herramienta potente, eficiente y segura. Su desarrollo se ha centrado en la modernidad, la escalabilidad y la robustez tecnológica, utilizando un stack de tecnologías de vanguardia:
  Stack Tecnológico
